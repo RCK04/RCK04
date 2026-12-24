@@ -20,7 +20,6 @@ Beyond web development, I have a growing interest in Data Analytics, Cloud Compu
 
 - Based in Olinda, Pernambuco, Brazil
 - Software Engineering Student
-- Project Lead at **Impact**
 - Exploring Cloud Computing, Data Engineering, and Software Architecture
 - Open to collaboration and new opportunities
 - My two cats are my official code reviewers - if they lie down on the keyboard, the code is approved
